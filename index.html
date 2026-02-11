@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mahsulot Do'koni</title>
+    <link href="/src/style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <main>
+      <header class="header">
+        <h1>Mahsulot Do'koni</h1>
+        <button id="createBtn" class="create-btn">+ Yangi Mahsulot Qo'shish</button>
+      </header>
+
+      <div id="createFormModal" class="modal hidden">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2>Yangi Mahsulot Qo'shish</h2>
+            <button id="closeModalBtn" class="close-btn">x</button>
+          </div>
+          <form id="productForm">
+            <div class="form-group">
+              <label for="productName">Mahsulot Nomi</label>
+              <input type="text" id="productName" required placeholder="Masalan: Mushuk yemasi">
+            </div>
+            <div class="form-group">
+              <label for="productPrice">Narx ($)</label>
+              <input type="number" id="productPrice" required placeholder="Masalan: 25.99" step="0.01">
+            </div>
+            <div class="form-group">
+              <label for="productButton">Tugma Matni</label>
+              <input type="text" id="productButton" required placeholder="Masalan: Sotib olish">
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="submit-btn">Qo'shish</button>
+              <button type="button" id="cancelBtn" class="cancel-btn">Bekor qilish</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <div class="wrapper">
+        <div id="all-cards" class="products-grid"></div>
+      </div>
+    </main>
+    <script type="module" src="/src/index.js"></script>
+  </body>
+</html>
